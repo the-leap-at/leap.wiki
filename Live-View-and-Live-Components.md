@@ -1,3 +1,8 @@
+- will need to update all below after more experimenting
+- the main issue is with preloads. If a page has a question, many answers with many comments and many updates. Even if I use the preload on each component, there will still be n+1
+- so I think the live view should provide the initial state, with all needed preloads
+
+
 # Concepts
 
 - Live Veiws should not hold any (or too much) logic. They should not call Repo (direct or indirect)
