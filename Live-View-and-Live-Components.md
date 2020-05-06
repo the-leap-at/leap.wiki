@@ -1,6 +1,20 @@
 ## Experiment 3
 
 - only one top-level live_view
+  - would act more like a router
+  - rendering the proper container components
+
+- there are 3 types of components
+  1. container
+    - responsible with page layout
+    - providing the initial state for the main components
+  2. main
+    - those are components that have a defined `State` struct that is changed through mutations
+    - they will behave mostly like the live_view in the **Experiment 2**
+    - they have subcomponents for which they provide the state
+  3. shared
+    - components that are used by many main components
+    - the main component should provide the state
 
 ### Conclusion
 #### `+`
